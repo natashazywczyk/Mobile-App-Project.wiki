@@ -1,1 +1,1 @@
-Welcome to the Mobile-App-Project wiki!
+Welcome to the Mobile-App-Project User Guide
