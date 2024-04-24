@@ -1,1 +1,1 @@
-Welcome to the Mobile-App-Project User Guide
+Welcome to the Mobile-App-Project User Guide (include pictures from app)
