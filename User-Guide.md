@@ -49,3 +49,8 @@ For the array, I made a function to parse the API dog breed starting letter, to 
 ## Page 5<br>
 
 ![image_2024-05-09_230920399](https://github.com/natashazywczyk/Mobile-App-Project/assets/128709275/d8924031-e347-46a0-bdd4-6da07dbce0f4)
+<br>
+After clicking on the 'CLICK FOR A SURPRISE' button, the user is then sent to this page. Two pictures of dogs appear, both with a button above. If the user clicks the 'PET' button, the amount of times the user clicked 'PET' is displayed and updated.<br>
+The amount of clicks each button had been pressed is stored within the website<br><br>
+
+For the data persistence, I used '.localStorage' which stores the value, in this case the number of clicks, to the local storage of the PC/Laptop or sites on that same computer.<br>
